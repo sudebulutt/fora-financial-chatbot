@@ -1,13 +1,9 @@
-# fora-financial-chatbot
-AI-powered financial assistant developed during my internship at Intertech to simplify user banking operations.
-
-📑 PROJE DETAYLARI
-
 # 🧭 FORA — Finansal Organizasyon Aracınız
 > *"Rüzgarı kontrol edemezsin ama yelkenler senin elinde."*
 
-FORA, büyük veriyi ve finansal ihtiyaçları anlaşılır, güvenli ve kişiselleştirilmiş bir deneyime dönüştüren **Yapay Zekâ Destekli Çoklu Ajan (Multi-Agent) Finans Asistanı**'dır.
+Intertech'teki stajım sırasında, kullanıcıların bankacılık işlemlerini kolaylaştırmak için geliştirilen yapay zekâ destekli finansal asistan.
 
+FORA, büyük veriyi ve finansal ihtiyaçları anlaşılır, güvenli ve kişiselleştirilmiş bir deneyime dönüştüren **Yapay Zekâ Destekli Çoklu Ajan (Multi-Agent) Finans Asistanı**'dır.
 
 ## 🎯 Temel Özellikler
 
@@ -17,8 +13,6 @@ FORA, büyük veriyi ve finansal ihtiyaçları anlaşılır, güvenli ve kişise
 * **Onay & Panik Freni:** Riskli işlemleri denetleyen engelleyici risk uyarıları.
 * **Kişiye Özel RAG Analizi:** Yalnızca kullanıcının portföyüne dokunan haber ve piyasa verisi taraması.
 
-
-
 ## 🧠 İş Analizi & Rolüm
 
 Intertech bünyesinde 3 İş Analisti ve 8 Yazılımcıdan oluşan Agile takımda **İş Analisti** olarak görev aldım:
@@ -26,8 +20,6 @@ Intertech bünyesinde 3 İş Analisti ve 8 Yazılımcıdan oluşan Agile takımd
 * **Ajan İş Kuralları (Business Rules):** 7 uzman ajanın görev sınırları ve karar ağaçlarının belirlenmesi.
 * **Guardrail Tasarımı:** Giriş/çıkış güvenlik kuralları ve regülasyon uyumluluğu (sorumluluk reddi vb.) denetimi.
 * **Çevik Süreç:** Agile/Scrum standartlarında User Story ve Kabul Kriterleri (Acceptance Criteria) dokümantasyonu.
-
-
 
 ## 🤖 Çoklu Ajan (Multi-Agent) Mimarisi
 
@@ -40,8 +32,6 @@ LangGraph orkestrasyonunda koordineli çalışan **7 Uzman Ajan**:
 * **Risk & Strateji Ajanı (RK):** Volatilite kontrolü ve engelleyici risk uyarıları.
 * **Risk Profil Ajanı (RS):** Kullanıcının risk toleransını tespit etme.
 
-
-
 ## 🛠️ Teknolojiler
 
 * **Frontend:** React, TypeScript, Vite, Tailwind CSS, Recharts
@@ -50,11 +40,12 @@ LangGraph orkestrasyonunda koordineli çalışan **7 Uzman Ajan**:
 * **Veri & Arama:** PostgreSQL (Neon), pgvector, BGE-M3 Reranker
 * **Altyapı:** Microsoft Azure, Caddy (HTTPS/TLS), GitHub
 
+## 🔒 Kaynak Kod
 
+Bu proje Intertech stajı kapsamında ekip olarak geliştirilmiştir. Kaynak kod gizli olduğu için bu repoda yalnızca proje tanıtımı ve iş analizi rolüm yer almaktadır.
 
 ## 👥 Proje Ekibi & İletişim
 
 **Intertech** staj programı kapsamında 11 kişilik ekip tarafından geliştirilmiştir.
-Sude Nur Bulut
 
-
+**Sude Nur Bulut** – İş Analisti | [LinkedIn](https://www.linkedin.com/in/sudenrbulut/)

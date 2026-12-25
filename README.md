@@ -8,8 +8,6 @@ AI-powered financial assistant developed during my internship at Intertech to si
 
 FORA, büyük veriyi ve finansal ihtiyaçları anlaşılır, güvenli ve kişiselleştirilmiş bir deneyime dönüştüren **Yapay Zekâ Destekli Çoklu Ajan (Multi-Agent) Finans Asistanı**'dır.
 
-🔗 **Canlı Demo: https://fora.germanywestcentral.cloudapp.azure.com/
-
 
 ## 🎯 Temel Özellikler
 
